@@ -39,3 +39,4 @@ Páginas oficiais do MundoCross em outras plataformas:
 - **Notion:** [MundoCross no Notion](https://bead-discovery-53c.notion.site/MundoCross-43c07bb7dbe280a9a217f10996c3efc1)
 - **Carrd:** [mundocross.carrd.co](https://mundocross.carrd.co/)
 - **Linktree:** [linktr.ee/mundocross.oficial](https://linktr.ee/mundocross.oficial)
+- **Substack:** [mundocross.substack.com](https://mundocross.substack.com/)
