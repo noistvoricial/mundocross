@@ -40,3 +40,7 @@ Páginas oficiais do MundoCross em outras plataformas:
 - **Carrd:** [mundocross.carrd.co](https://mundocross.carrd.co/)
 - **Linktree:** [linktr.ee/mundocross.oficial](https://linktr.ee/mundocross.oficial)
 - **Substack:** [mundocross.substack.com](https://mundocross.substack.com/)
+
+- [Como testar um IPTV antes de assinar](https://mundocrossiptv.blogspot.com/2026/12/como-testar-um-iptv-antes-de-assinar.html)
+- [O que avaliar num serviço de IPTV no Brasil](https://mundocross5.wordpress.com/2026/12/20/o-que-avaliar-num-servico-de-iptv-no-brasil/)
+- [Por que o IPTV trava e como diagnosticar a rede](https://mundocross.hashnode.dev/por-que-o-iptv-trava-e-como-diagnosticar-a-rede)
